@@ -1,5 +1,7 @@
 # Fortnite Daily Shop!
 
+[![Licencia: MIT](https://img.shields.io/badge/licencia-MIT-green)](LICENSE)
+
 M2 · Async Odyssey — U2 · JavaScript avanzado y herramientas del frontend.
 Web Development I, the Client · U-tad.
 
@@ -182,3 +184,7 @@ Se pensó una primera opción, que era separar estos componentes de los lotes en
 Por este problema, se decidió finalmente mostrar cada lote en una sola vista entera. Así se evita confundir el precio del lote con el de cada objeto por separado y también se simplifica la forma en la que se muestran los datos en la pagina y para el usuario.
 
 La limitación es que la vista de los lotes no muestra el detalle de todos los componentes internos. En una futura versión de este Fortnite Daily Shop se podría añadir una vista ampliada que los enseñase, y que además te muestre el precio que te descuentas comprando el lote frente a los objetos de forma individual.
+
+## Licencia
+
+Distribuido bajo la licencia MIT. Consulta el archivo [LICENSE](LICENSE).
